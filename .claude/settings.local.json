@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(PYTHONIOENCODING=utf-8 python -c ' *)",
+      "Read(//c/Program Files \\\\\\(x86\\\\\\)/Microsoft/Edge/Application/**)",
+      "Bash(where wkhtmltopdf *)",
+      "Bash(pip install *)",
+      "Bash(python -c \"import pypdf,fitz;print\\('pypdf',pypdf.__version__\\);print\\('fitz OK'\\)\")",
+      "Bash('/c/Program Files/Google/Chrome/Application/chrome.exe' --headless=new --disable-gpu --no-sandbox '--user-data-dir=C:\\\\Users\\\\etulyon1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-etulyon1-Downloads-Analyzing-Flight-Interconnected-Data--using-Graphframes\\\\e56ea3a4-6632-484b-9ecc-f32ea8df7692\\\\scratchpad\\\\chromeprof' --no-pdf-header-footer '--print-to-pdf=C:\\\\Users\\\\etulyon1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-etulyon1-Downloads-Analyzing-Flight-Interconnected-Data--using-Graphframes\\\\e56ea3a4-6632-484b-9ecc-f32ea8df7692\\\\scratchpad\\\\report.pdf' file:///C:/Users/etulyon1/AppData/Local/Temp/claude/C--Users-etulyon1-Downloads-Analyzing-Flight-Interconnected-Data--using-Graphframes/e56ea3a4-6632-484b-9ecc-f32ea8df7692/scratchpad/report_final.html)",
+      "Read(//c/Users/etulyon1/AppData/Local/Temp/claude/C--Users-etulyon1-Downloads-Analyzing-Flight-Interconnected-Data--using-Graphframes/e56ea3a4-6632-484b-9ecc-f32ea8df7692/scratchpad/**)",
+      "Bash(PYTHONIOENCODING=utf-8 python build.py --measure)",
+      "Bash(PYTHONIOENCODING=utf-8 python -)",
+      "Bash(PYTHONIOENCODING=utf-8 python build.py)"
+    ]
+  }
+}
